@@ -1,0 +1,7 @@
+claude.ai
+api.anthropic.com
+claude.com
+claudeusercontent.com
+console.anthropic.com
+mcp-proxy.anthropic.com
+platform.claude.com
